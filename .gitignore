@@ -1,0 +1,5 @@
+node_modules/
+cuadros/
+__pycache__/
+*.wav
+*.mp4

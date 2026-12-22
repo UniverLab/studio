@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Garamond;src:url(fonts/garamond.ttf);font-weight:400 800}@font-face{font-family:Garamond;src:url(fonts/garamond-it.ttf);font-style:italic;font-weight:400 800}
+@font-face{font-family:OldStd;src:url(fonts/oldstd-b.ttf);font-weight:700}@font-face{font-family:Mono;src:url(fonts/mono.ttf);font-weight:400 800}
+html,body{margin:0;background:#F4F0EA;overflow:hidden}#plate,#c{position:absolute;left:0;top:0;width:100vw;height:100vh}#plate{color:#1D1510;clip-path:inset(37px)}
+</style><svg id="plate" xmlns="http://www.w3.org/2000/svg"></svg><canvas id="c"></canvas>
+<script src="escenas.js"></script><script>
+const u=new URLSearchParams(location.search),day=u.get('dia');const add=s=>new Promise((r,j)=>{const e=document.createElement('script');e.src=s;e.onload=r;e.onerror=j;document.body.appendChild(e)});
+(async()=>{await Promise.all(['italic 440 60px Garamond','520 60px Garamond','700 60px OldStd','450 20px Mono','520 20px Mono'].map(f=>document.fonts.load(f,'Añλό')));await add(`../dia-${day}/tiempos.js`);if(day==='9')await add('previo9.js');await add('motor.js');await logo.decode();if(day!=='1')await add('comun.js');if('3569'.includes(day))await add('animal.js');await add(`dia${day}.js`);window.READY=1})().catch(e=>{window.FAIL=String(e&&e.stack||e)});
+window.onerror=(m,s,l,c2)=>{window.FAIL=m+' '+s+':'+l+':'+c2};
+</script>

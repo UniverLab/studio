@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Garamond;src:url(fonts/garamond.ttf);font-weight:400 800}@font-face{font-family:Garamond;src:url(fonts/garamond-it.ttf);font-style:italic;font-weight:400 800}
+@font-face{font-family:OldStd;src:url(fonts/oldstd-b.ttf);font-weight:700}@font-face{font-family:Mono;src:url(fonts/mono.ttf);font-weight:400 800}
+html{background:#F4F0EA}html.noche{background:#222928 url(fondo-noche.jpg)}body{margin:0;overflow:hidden}#c{position:absolute;left:0;top:0;width:100vw;height:100vh}
+</style><canvas id="c"></canvas><script>
+// pagina.html?pieza=<slug>&w=&h= : loads piezas/<slug>/datos.js (generated) and escena.js
+window.onerror=(m,s,l,c)=>{window.FAIL=m+' '+s+':'+l+':'+c};
+const D_='../piezas/'+new URLSearchParams(location.search).get('pieza')+'/',add=s=>new Promise((r,j)=>{const e=document.createElement('script');e.src=s;e.onload=r;e.onerror=()=>j('no carga '+s);document.body.appendChild(e)});
+(async()=>{await Promise.all(['italic 440 60px Garamond','520 60px Garamond','700 60px OldStd','450 20px Mono','520 20px Mono'].map(f=>document.fonts.load(f,'Añλό')));
+await add(D_+'datos.js');if(window.PIEZA.tema==='noche')document.documentElement.className='noche';await add('nucleo.js');await logo.decode();if(window.PIEZA.medios){await add(D_+'medios.js');await window.MEDIOS}await add(D_+'escena.js');window.READY=1})().catch(e=>{window.FAIL=String(e&&e.stack||e)});
+</script>
