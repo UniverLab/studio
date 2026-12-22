@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "letria-renombre",
+    "fecha": "2026-12-10",
+    "publicaciones": {
+      "linkedin-member": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536777995274035200"
+    },
+    "titulo": "TeXForge ahora se llama Letria",
+    "carpeta": "piezas/letria-renombre"
+  },
+  {
+    "slug": "skills-en-binario",
+    "fecha": "2026-12-11",
+    "publicaciones": {
+      "bluesky": "https://bsky.app/profile/univerlab.bsky.social/post/3n4fjek2oqe2e",
+      "linkedin-member": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537167907638693888",
+      "x": "https://x.com/i/status/2131402261213405284"
+    },
+    "titulo": "Las skills van en el binario",
+    "carpeta": "piezas/skills-en-binario"
+  },
+  {
+    "slug": "novena-dia-1",
+    "fecha": "2026-12-16",
+    "publicaciones": {
+      "bluesky": "https://bsky.app/profile/univerlab.bsky.social/post/3n4s3ahfqp32x",
+      "linkedin-member": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538959442109726720",
+      "x": "https://x.com/i/status/2133193599944638970",
+      "youtube": "https://www.youtube.com/watch?v=rX7mKegiBZM"
+    },
+    "titulo": "Novena, día 1: ¿Qué significa «el Verbo» en la Novena?",
+    "carpeta": "piezas/novena/dia-1"
+  },
+  {
+    "slug": "canopy-33",
+    "fecha": "2026-12-17",
+    "publicaciones": {
+      "x": "https://x.com/i/status/2133609132301103542",
+      "bluesky": "https://bsky.app/profile/univerlab.bsky.social/post/3n4uxkelwwv2h"
+    },
+    "titulo": "Canopy 3.3",
+    "carpeta": "piezas/canopy-33"
+  },
+  {
+    "slug": "novena-dia-2",
+    "fecha": "2026-12-17",
+    "publicaciones": {
+      "bluesky": "https://bsky.app/profile/univerlab.bsky.social/post/3n4ulq6hdec2z",
+      "linkedin-member": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539321785754894337",
+      "x": "https://x.com/i/status/2133556179095707741",
+      "youtube": "https://www.youtube.com/watch?v=P5eICPSGTsM"
+    },
+    "titulo": "Novena, día 2: «Potestativo el rehusar»: María podía decir que no",
+    "carpeta": "piezas/novena/dia-2"
+  },
+  {
+    "slug": "gitkit-ghscaff-1.0",
+    "fecha": "2026-12-18",
+    "publicaciones": {
+      "bluesky": "https://bsky.app/profile/univerlab.bsky.social/post/3n4xamqnfkw2i",
+      "linkedin-member": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539704080059887616",
+      "x": "https://x.com/i/status/2133938537904877870",
+      "youtube": "https://www.youtube.com/watch?v=ZWZkDBdQkb8"
+    },
+    "titulo": "GitKit y ghScaff 1.0",
+    "carpeta": "piezas/gitkit-ghscaff-1.0"
+  },
+  {
+    "slug": "novena-dia-3",
+    "fecha": "2026-12-18",
+    "publicaciones": {
+      "bluesky": "https://bsky.app/profile/univerlab.bsky.social/post/3n4x46x7rha2x",
+      "linkedin-member": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539684172538241026",
+      "x": "https://x.com/i/status/2133918559688352116",
+      "youtube": "https://www.youtube.com/watch?v=tkrVyKLj-io"
+    },
+    "titulo": "Novena, día 3: ¿Qué traemos de fábrica? «Por infusión»",
+    "carpeta": "piezas/novena/dia-3"
+  },
+  {
+    "slug": "novena-dia-4",
+    "fecha": "2026-12-19",
+    "publicaciones": {
+      "bluesky": "https://bsky.app/profile/univerlab.bsky.social/post/3n4zqnilfqo2t",
+      "linkedin-member": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540064465560440832",
+      "x": "https://x.com/i/status/2134299073071005980",
+      "youtube": "https://www.youtube.com/watch?v=4BkQSKH0fJI"
+    },
+    "titulo": "Novena, día 4: «Anonadado» no significa sorprendido",
+    "carpeta": "piezas/novena/dia-4"
+  },
+  {
+    "slug": "novena-dia-5",
+    "fecha": "2026-12-20",
+    "publicaciones": {
+      "bluesky": "https://bsky.app/profile/univerlab.bsky.social/post/3n54by6tn222g",
+      "linkedin-member": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540430894721855488",
+      "x": "https://x.com/i/status/2134665033984463282",
+      "youtube": "https://www.youtube.com/watch?v=XIdqpjdDI_k"
+    },
+    "titulo": "Novena, día 5: ¿Qué es una «visión beatífica terrestre»?",
+    "carpeta": "piezas/novena/dia-5"
+  },
+  {
+    "slug": "novena-dia-6",
+    "fecha": "2026-12-21",
+    "publicaciones": {
+      "bluesky": "https://bsky.app/profile/univerlab.bsky.social/post/3n56nm5p62c2z",
+      "linkedin-member": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540771350441930752",
+      "x": "https://x.com/i/status/2135005954600996975",
+      "youtube": "https://www.youtube.com/watch?v=dXoEMvs15uA"
+    },
+    "titulo": "Novena, día 6: El detalle terrenal de la Novena que pasamos por alto",
+    "carpeta": "piezas/novena/dia-6"
+  }
+]
